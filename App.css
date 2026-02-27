@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 50px 30px;
+  text-align: center;
+  border-bottom: 8px solid #764ba2;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.app-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="20" fill="rgba(255,255,255,0.05)"/><circle cx="80" cy="80" r="30" fill="rgba(255,255,255,0.05)"/></svg>');
+  pointer-events: none;
+}
+
+.app-header h1 {
+  font-size: 3.5em;
+  margin: 0;
+  text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 1;
+  font-weight: 700;
+}
+
+.header-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2em;
+  margin-top: 12px;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0.5px;
+}
+
+.app-content {
+  flex: 1;
+  padding: 50px 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.panel-separator {
+  margin: 80px 0;
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  position: relative;
+}
+
+.panel-separator::after {
+  content: "●";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  color: #667eea;
+  font-size: 1.5em;
+  padding: 0 12px;
+}
+
+/* Footer */
+.app-footer {
+  background: #333;
+  color: #aaa;
+  text-align: center;
+  padding: 30px;
+  font-size: 0.95em;
+  border-top: 1px solid #555;
+}
+
+.app-footer p {
+  margin: 0;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .app-content {
+    padding: 40px 20px;
+  }
+
+  .app-header h1 {
+    font-size: 2.5em;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    padding: 30px 20px;
+  }
+
+  .app-header h1 {
+    font-size: 2em;
+  }
+
+  .header-subtitle {
+    font-size: 1em;
+  }
+
+  .app-content {
+    padding: 30px 15px;
+  }
+
+  .panel-separator {
+    margin: 50px 0;
+  }
+}
+

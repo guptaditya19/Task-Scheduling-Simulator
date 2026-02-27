@@ -1,0 +1,1 @@
+{"processes":[{"arrival":2,"burst":5,"priority":1,"allocatedResources":[0],"neededResources":[10]},{"arrival":4,"burst":1,"priority":2,"allocatedResources":[10],"neededResources":[0]}]}

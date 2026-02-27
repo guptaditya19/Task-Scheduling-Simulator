@@ -1,0 +1,1 @@
+{"algorithm":"FCFS","timeQuantum":2,"processes":[{"arrival":2,"burst":5,"priority":1},{"arrival":4,"burst":1,"priority":2}]}
